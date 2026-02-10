@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1768558796 source:c:\users\sathe\desktop\cadd\bus_reservation_finalc\main.c
+	<stdio.h>
+	<string.h>
+	<unistd.h>
+
